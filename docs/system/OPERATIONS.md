@@ -51,3 +51,13 @@ Ensure valid JSON after editing. Rebuild the application to pick up changes in p
 - Target platform: Vercel (zero-config).
 - Also compatible with Netlify or any Node.js host.
 - No environment variables needed for deployment.
+
+## Package-manager maintenance
+
+The `packageManager` field selects pnpm 11.29.1 by exact version and registry
+SHA-512 integrity. This release includes upstream extraction, terminal-output
+and bundled-dependency security fixes. Its authenticated artifact was qualified
+before the seven-day observation window ends on December 17, 2026 at 19:51 UTC.
+The dependency quarantine remains 10,080 minutes with the existing allowed
+build scripts. CI derives the manager version from the same field.
+[Upstream release](https://github.com/pnpm/pnpm/releases/tag/v11.29.1).
