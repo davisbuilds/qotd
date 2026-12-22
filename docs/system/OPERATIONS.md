@@ -15,7 +15,7 @@ Open `http://localhost:3000`.
 pnpm dev            # Dev server with hot reload
 pnpm build          # Production build
 pnpm start          # Start production server
-pnpm lint           # Comment ratchet, then ESLint
+pnpm lint           # Comment ratchet, then Oxlint
 pnpm test           # Vitest suite, then the dead-code check
 ```
 
@@ -28,7 +28,7 @@ No environment variables are required. The app runs entirely with local data.
 GitHub Actions runs `.github/workflows/ci.yml` on pushes and pull requests to `main`.
 The workflow uses SHA-pinned actions and runs:
 
-- `pnpm lint` (comment ratchet, then ESLint)
+- `pnpm lint` (comment ratchet, then Oxlint)
 - `pnpm test`
 - `pnpm build`
 

@@ -15,7 +15,7 @@ dark-mode-first theming. Quotes come from `data/quotes.json` (a flat array of
 ## Verification
 
 Run the CI gate before pushing: `pnpm lint && pnpm test && pnpm build`
-(`pnpm lint` is the comment ratchet plus ESLint; `pnpm test` is the Vitest
+(`pnpm lint` is the comment ratchet plus Oxlint; `pnpm test` is the Vitest
 suite plus the dead-code check).
 
 ## Implementation Gotchas
