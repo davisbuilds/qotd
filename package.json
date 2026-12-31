@@ -15,11 +15,11 @@
     "test:unit": "vitest run"
   },
   "dependencies": {
-    "@radix-ui/react-slot": "^1.5.3",
+    "@radix-ui/react-slot": "^1.5.4",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^1.92.0",
-    "next": "16.5.2",
+    "lucide-react": "^1.95.0",
+    "next": "16.5.3",
     "next-themes": "^0.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -32,13 +32,13 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "autoprefixer": "^10.7.1",
-    "baseline-browser-mapping": "^2.11.44",
-    "browserslist": "^4.29.6",
-    "caniuse-lite": "^1.0.30001834",
-    "oxlint": "^1.98.0",
+    "baseline-browser-mapping": "^2.11.46",
+    "browserslist": "^4.30.0",
+    "caniuse-lite": "^1.0.30001835",
+    "oxlint": "^1.99.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }
